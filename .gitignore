@@ -1,3 +1,20 @@
+# Ignore compiled class files
+*.class
+
+# Ignore build directories
+bin/
+out/
+target/
+
+# Ignore IDE project files
+.idea/
+*.iml
+.vscode/
+
+# Ignore system files
+.DS_Store
+
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
